@@ -1,0 +1,24 @@
+# Local user config (contains local drive paths & recent project history)
+config.json
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# PyInstaller build staging & generated binaries (upload .exe/.zip to GitHub Releases)
+_build/
+build/
+dist/
+*.spec
+*.exe
+*.zip
+
+# Runtime logs, backups & DDC staging trash
+*.log
+*.bak
+.uel_trash/

@@ -1,0 +1,39 @@
+Proprietary Software License — All Rights Reserved
+专有软件使用许可协议（保留所有权利）
+
+Copyright (c) 2026 suzuwind. All Rights Reserved.
+
+1. Grant of Use / 使用授权
+   You are permitted to view the publicly hosted source code for security
+   inspection and to download and run the unmodified Software ("Lite Launcher")
+   free of charge for personal use or internal team use only.
+   本协议仅授权用户出于安全核验目的查看公开源码，并免费下载、运行未经修改的
+   原版软件（包括源码直接运行或作者发布的二进制安装包），仅限于个人使用及团队
+   内部使用。
+
+2. Strict Prohibition on Modification & Redistribution / 严禁修改与二次分发
+   Only the copyright holder (suzuwind) retains the exclusive right to modify,
+   adapt, translate, build derivative works from, or release updated versions of
+   this Software, now and in all future versions.
+   Without prior explicit written permission from the copyright holder, you may NOT:
+   (a) modify, patch, alter, or create any derivative works based on the source
+       code, assets, or binaries;
+   (b) reverse engineer, decompile, repackage, or remove/alter author copyright
+       notices;
+   (c) redistribute, mirror, sublicense, rent, lease, or sell the Software or
+       any modified/repackaged version for free or for any fee.
+
+   现在及未来所有版本均仅支持并仅允许著作权人（suzuwind）本人修改本软件及发布
+   更新。未经著作权人明确书面许可，任何第三方均不得：
+   （a）修改、篡改源码、资源或可执行程序，或基于本软件制作任何衍生作品/二改版；
+   （b）反编译、二次打包或去除/篡改原作者版权与署名信息；
+   （c）以任何形式二次分发、镜像搬运、转授许可或付费售卖本软件及其修改版本。
+
+3. Disclaimer of Warranty / 免责声明
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+   LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE
+   SOFTWARE.
+   本软件按“现状”提供，不提供任何明示或暗示担保；因使用本软件引发的任何直接或
+   间接损失，由使用者自行承担。
